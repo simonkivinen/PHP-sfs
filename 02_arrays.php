@@ -48,7 +48,7 @@ foreach ($students as $student) {
     echo "<tr><td>{$student['name']}</td><td>webdevelopment</td><td>{$student['courses']['webdevelopment']}</td></tr>";
 }
 echo "</table>";
-echo "<table border='0' cellpadding='5'><tr><th>Namn</th><th>Kurs</th><th>Betyg</th></tr>";
+echo "<table border='1' cellpadding='5'><tr><th>Namn</th><th>Kurs</th><th>Betyg</th></tr>";
 foreach ($students as $student) {
     foreach ($student["courses"] as $course => $grade) {
         echo "<tr><td>{$student['name']}</td><td>$course</td><td>$grade</td></tr>";
