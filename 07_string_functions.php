@@ -24,3 +24,4 @@ echo strtoupper($sentence) . "<br>";
 echo substr($sentence, 0, 3) . "<br>";        
 echo strpos($sentence, "kul") . "<br>";       
 echo trim("   mellanslag runt   ") . "|<br>"; 
+?>

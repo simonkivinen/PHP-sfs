@@ -23,3 +23,4 @@ foreach ($cars as $car) {
     echo "<tr><td>{$car['brand']}</td><td>{$car['model']}</td><td>{$car['year']}</td></tr>";
 }
 echo "</table>";
+?>

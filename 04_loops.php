@@ -28,3 +28,4 @@ for ($i = 1; $i <= 10; $i++) {
     if ($i > 7) break;            // avbryt loopen helt
     echo "$i ";
 }
+?>

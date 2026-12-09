@@ -41,3 +41,4 @@ foreach ($tests as [$label, $a, $b]) {
     echo "<tr><td>$label</td><td>" . var_export($a == $b, true) . "</td><td>" . var_export($a === $b, true) . "</td></tr>";
 }
 echo "</table>";
+?>

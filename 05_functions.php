@@ -45,3 +45,4 @@ echo "Anonym med use: " . $anonWithUse(5) . "<br>";
 
 $arrowAuto = fn($n) => $n * $multiplier;              
 echo "Arrow utan use: " . $arrowAuto(5) . "<br>";
+?>

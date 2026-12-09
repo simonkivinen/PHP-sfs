@@ -28,3 +28,4 @@ foreach ($numbers as $n) {
     }
 }
 echo "Manuell loop: " . implode(", ", $manual) . "<br>";
+?>

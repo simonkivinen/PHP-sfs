@@ -55,3 +55,4 @@ foreach ($students as $student) {
     }
 }
 echo "</table>";
+?>
